@@ -1,0 +1,132 @@
+CAREERSETU - AI ASSISTED PATHWAY GUIDANCE COPILOT
+
+USER
+│
+├── Enters:Stage of Schooling,Preferred Subjects,Interests,Aspirations,State (Optional) One by one;
+▼
+CONVERSATIONAL AI INTERFACE
+│
+├── User can type naturally
+▼
+LLM PROFILE EXTRACTION LAYER
+│
+├── Extracts structured information
+│
+├── Converts to JSON
+│
+▼
+PATHWAY KNOWLEDGE BASE
+│
+├── Academic Streams
+├── Diploma Programs
+├── ITI Pathways
+├── Skill Development Programs
+├── Scholarships
+├── Government Schemes
+├── Competitive Exams
+└── Metadata Repository
+│
+│ Example Row
+│
+│ Pathway : MPC
+│ Eligibility Stage   : Class 10+
+│ Subjects: Maths, Physics
+│ Interest: Technology
+│ Fee     : Medium
+│ Exams   : JEE, EAMCET
+│
+▼
+RECOMMENDATION ENGINE
+│
+├── Compare Student Profile
+│      with Pathway Database
+│
+├── Weighted Scoring
+│
+│ Class Match      → Highest Weight
+│ Interest Match   → High Weight
+│ Subject Match    → Medium Weight
+│ Aspiration Match → Medium Weight
+│ State Match      → Optional Weight
+│
+▼
+SCORING & RANKING
+│
+├── Calculate Scores
+│
+│ MPC                  = 92
+│ Diploma Engineering  = 84
+│ ITI Electronics      = 71
+│
+▼
+PRIORITY PATHWAY TABLE
+│
+├──────────────────────────────────────────────┤
+│ Rank │ Pathway │ Fee │ Eligible │ Exams     │
+├──────────────────────────────────────────────┤
+│ 1    │ MPC     │ Med │ Class 11 │ JEE       │
+│ 2    │ Diploma │ Low │ After 10 │ POLYCET   │
+│ 3    │ ITI     │ Low │ After 10 │ NA        │
+├──────────────────────────────────────────────┤
+│
+├── Additional Columns
+│      • Courses Involved
+│      • Timeline
+│      • Required Skills
+│      • Fee Category
+│      • Competitive Exams
+│
+▼
+CLASS-AWARE GUIDANCE LAYER
+│
+├── Class 6–8
+│      • Exploration Focus
+│      • Simple Explanations
+│      • Awareness Building
+│
+├── Class 9–10
+│      • Stream Selection
+│      • Diploma / ITI Options
+│      • Early Career Awareness
+│
+├── Class 11–12
+│      • Detailed Pathways
+│      • Entrance Exams
+│      • College / Degree Information
+│
+▼
+RAG (RETRIEVAL AUGMENTED GENERATION)
+│
+├── User asks question
+│
+│ Example:
+│ "What is MPC?"
+│
+├── Retrieve Relevant Records
+│      from Knowledge Base
+│
+├── Retrieved Information
+│      + User Question
+│
+└── Sent to LLM
+│
+▼
+LLM EXPLANATION ENGINE
+│
+├── Student-Friendly Explanation
+├── Parent-Friendly Explanation
+├── Pathway Benefits
+├── Exam Information
+├── Future Opportunities
+└── Guidance Notes
+│
+▼
+FINAL OUTPUT
+│
+├── Ranked Pathways
+├── Courses
+├── Eligible Stage
+├── Fee Category
+├── Competitive Exams
+├── AI Explanation
+└── Pathway Exploration Guidance

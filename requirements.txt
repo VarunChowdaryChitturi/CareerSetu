@@ -1,0 +1,12 @@
+chromadb
+Flask
+groq
+numpy
+openpyxl
+pandas
+python-dotenv
+requests
+sentence-transformers
+streamlit
+torch
+transformers

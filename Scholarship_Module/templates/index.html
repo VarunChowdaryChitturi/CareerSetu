@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarship Finder</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            margin:40px;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .filters{
+            display:grid;
+            grid-template-columns: repeat(2,1fr);
+            gap:15px;
+            margin-bottom:20px;
+        }
+
+        select{
+            padding:8px;
+            width:100%;
+        }
+
+        button{
+            padding:10px 20px;
+            cursor:pointer;
+        }
+
+        .result-card{
+            border:1px solid #ccc;
+            padding:15px;
+            margin-top:15px;
+            border-radius:8px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Scholarship Finder</h1>
+
+<form method="POST">
+
+    <div class="filters">
+
+        {% for col in filter_columns %}
+
+            <div>
+
+                <label><b>{{ col }}</b></label>
+
+                <select name="{{ col }}">
+
+                    {% for value in dropdown_options[col] %}
+
+                        <option value="{{ value }}">
+                            {{ value }}
+                        </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+    <button type="submit">
+        Find Scholarships
+    </button>
+
+</form>
+
+<hr>
+
+{% if results is not none %}
+
+    <h2>Results</h2>
+
+    {% if results|length == 0 %}
+
+        <h3>No Scholarships Found</h3>
+
+    {% else %}
+
+        {% for row in results %}
+
+            <div class="result-card">
+
+                <h3>
+                    {{ row["Scholarship Name"] }}
+                </h3>
+
+                <p>
+
+                    <b>Ministry:</b>
+                    {{ row["Ministry"] }}
+
+                </p>
+
+                <p>
+
+                    <b>Category:</b>
+                    {{ row["Scholarship Category"] }}
+
+                </p>
+
+                <p>
+
+                    <b>Community:</b>
+                    {{ row["Community"] }}
+
+                    |
+
+                    <b>Gender:</b>
+                    {{ row["Gender"] }}
+
+                    |
+
+                    <b>Income:</b>
+                    {{ row["Income"] }}
+
+                </p>
+
+                <p>
+
+                    <b>Disability:</b>
+                    {{ row["Disability Status"] }}
+
+                    |
+
+                    <b>Age:</b>
+                    {{ row["Age Limit"] }}
+
+                </p>
+
+            </div>
+
+        {% endfor %}
+
+    {% endif %}
+
+{% endif %}
+
+</body>
+</html>

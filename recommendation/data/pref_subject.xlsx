@@ -1,0 +1,77 @@
+Pathways,subject
+"MPC (Mathematics, Physics, Chemistry)","MPC (Mathematics, Physics, Chemistry)"
+"BiPC (Botany, Zoology, Physics, Chemistry)","BiPC (Botany, Zoology, Physics, Chemistry)"
+"MEC (Mathematics, Economics, Commerce)","MEC (Mathematics, Economics, Commerce)"
+"HEC (History, Economics, Civics)","HEC (History, Economics, Civics)"
+"HGE (History, Geography, Economics)","HGE (History, Geography, Economics)"
+"CEC (Commerce, Economics, Civics)","CEC (Commerce, Economics, Civics)"
+"CEG (Commerce, Economics, Geography)","CEG (Commerce, Economics, Geography)"
+"MLC (Modern Language, History, Civics)","MLC (Modern Language, History, Civics)"
+"CLC (Classical Language, History, Civics)","CLC (Classical Language, History, Civics)"
+"CLMH (Classical Language, Modern Language, History)","CLMH (Classical Language, Modern Language, History)"
+"MEH (Modern Language, Economics, History)","MEH (Modern Language, Economics, History)"
+"MLEC (Modern Language, Economics, Commerce)","MLEC (Modern Language, Economics, Commerce)"
+"CEH (Commerce, Economics, History)","CEH (Commerce, Economics, History)"
+"GHC (Geography, History, Civics)","GHC (Geography, History, Civics)"
+"PEC (Public Administration, Economics, Civics)","PEC (Public Administration, Economics, Civics)"
+"PHC (Public Administration, History, Civics)","PHC (Public Administration, History, Civics)"
+"PCC (Public Administration, Commerce, Civics)","PCC (Public Administration, Commerce, Civics)"
+"PECo (Public Administration, Economics, Commerce)","PECo (Public Administration, Economics, Commerce)"
+"PEH (Psychology, Economics, History)","PEH (Psychology, Economics, History)"
+"HGPA (History, Geography, Public Administration)","HGPA (History, Geography, Public Administration)"
+"HGPA (History, Geography, Public Administration)","HGPA (History, Geography, Public Administration)"
+Diploma in Civil Engineering (CE),Construction Materials; Surveying; Building Construction; Concrete Technology; Geotechnical Engineering; Hydraulics; Structural Engineering; Transportation Engineering; Estimating and Costing
+Diploma in Computer Science and Engineering (CS),Computer Programming; Data Structures; Algorithms; Computer System Organization; Operating Systems; DBMS; Computer Networks; Software Engineering
+Diploma in Mechanical Engineering (ME),Basic Mechanical Engineering; Material Science & Engineering; Fluid Mechanics & Hydraulic Machinery; Manufacturing Engineering; Thermal Engineering; Strength of Materials; Theory of Machines & Mechanisms; Design of Machine Elements
+Diploma in Electrical & Electronics Engineering (EE),Electrical Circuits; Electric Motors and Transformers; Power Electronics; Power Transmission and Distribution; Electrical Measurements; Microcontroller Applications; Renewable Energy Power Plants; Building Electrification
+Diploma in Electronics & Communication Engineering (EC),Electronic Devices and Circuits; Digital Electronics; Analog Electronics; Microprocessors and Microcontrollers; Communication Systems; Embedded Systems; VLSI Technology; Industrial Electronics
+Diploma in Chemical Engineering (CH),Industrial Chemistry; Chemical Process Calculations; Momentum Transfer; Engineering Thermodynamics; Heat Transfer; Mass Transfer; Chemical Reaction Engineering; Process Control and Instrumentation
+3-D Animation and Graphics,"3D Modeling, Character Design, 3D Animation, Character Rigging, Visual Effects (VFX), Motion Graphics, Rendering & Compositing, Storyboarding"
+Additive Manufacturing,"CAD and 3D Modeling, 3D Printing Technology, Additive Manufacturing Processes, Rapid Prototyping, Materials for Additive Manufacturing, Quality Inspection and Testing"
+Advanced Mechatronics and Industrial Automation,"Robotics, Control Systems, Industrial Automation, Embedded Systems, Sensors and Instrumentation, PLC Programming, Microcontrollers, Mechatronic System Design"
+Aeronautical Engineering,"Aerodynamics, Aircraft Structures, Aircraft Propulsion, Flight Mechanics, Aircraft Materials, Avionics, Aircraft Systems, Automatic Flight Control Systems"
+Aerospace Engineering,"Aerodynamics, Aircraft Structures, Flight Mechanics, Propulsion Systems, Aerospace Materials, Avionics, Aircraft Systems, Control Systems"
+Aircraft Maintenance Engineering,"Aircraft Maintenance Practices, Aircraft Structures and Systems, Aerodynamics, Aviation Legislation, Electrical Fundamentals, Electronics Fundamentals, Avionics, Aircraft Engines and Propulsion"
+Airline Management,"Airline Operations and Scheduling, Cabin Crew Resource Management, Aircraft Maintenance Management, Airlines Terminal Operations, Airport Management, Aviation Safety and Security"
+Apparel and Production Management,"Fashion Design, Apparel Production, Pattern Making, Textile Manufacturing, Garment Production Machinery, Quality Assurance in Apparel Industry, CAD/CAM for Apparel Products, Apparel Marketing and Merchandising"
+Architecture and Interior Decoration,"Architectural Design, Architectural Graphics, Building Construction, Building Materials and Technology, Computer Aided Design and Drafting, Surveying, History of Architecture, Building Services"
+Artificial Intelligence (AI) and Data Science,"Programming for Problem Solving, Data Structures and Algorithms, Database Management Systems, Machine Learning, Data Mining, Artificial Intelligence, Big Data Analytics, Statistics for Data Science"
+Automation Engineering,"Control Systems, Industrial Automation, PLC Programming, Sensors and Actuators, Robotics, Embedded Systems, Microcontrollers, Instrumentation Engineering"
+Automation and Robotics,"Robotics, Control Systems, Industrial Automation, Sensors and Actuators, PLC Programming, Embedded Systems, Microcontrollers, Machine Vision"
+Biomedical Engineering,"Biomedical Instrumentation, Biomaterials, Biomechanics, Medical Imaging Systems, Human Anatomy and Physiology, Sensors and Bio-Instrumentation, Signals and Systems, Measurements and Control Systems"
+Biomedical Instrumentation,"Biomedical Instrumentation, Medical Imaging Systems, Biomedical Measurements and Sensors, ECG/EEG/EMG Instrumentation, Bio-potential Amplifiers and Electrodes, Ultrasound Instrumentation"
+Biotechnology,"Cell Biology, Molecular Biology, Genetics, Biochemistry, Microbiology, Genetic Engineering, Bioprocess Engineering, Bioinformatics"
+Carpet and Textile Technology,"Textile Fibres, Yarn Manufacturing, Fabric Production, Textile Testing, Dyeing and Finishing"
+Ceramic Technology,"Ceramic Materials, Refractories, Glass Technology, Material Testing, Manufacturing Processes"
+Chemical Engineering,"Thermodynamics, Fluid Mechanics, Heat Transfer, Mass Transfer, Chemical Reaction Engineering"
+Civil Engineering,"Structural Engineering, Geotechnical Engineering, Transportation Engineering, Environmental Engineering, Surveying"
+Civil and Environmental Engineering,"Environmental Engineering, Water Resources Engineering, Waste Management, Structural Engineering, Transportation Engineering"
+Computer Science and Engineering,"Programming for Problem Solving, Data Structures and Algorithms, Database Management Systems, Operating Systems, Computer Networks, Computer Organization and Architecture, Theory of Computation, Compiler Design, Software Engineering, Artificial Intelligence, Machine Learning, Cloud Computing, Cyber Security"
+Dairy Technology,"Dairy Chemistry, Dairy Microbiology, Dairy Engineering, Dairy Technology, Dairy Economics"
+Electrical Engineering,"Basic Electrical Engineering, Network Analysis, Electrical Machines, Power Electronics, Control Systems, Electromagnetic Fields, Power Systems, Communication Systems, Measurements and Instrumentation, Microprocessors and Microcontrollers, Robotics and Automation, Electric Vehicles, Smart Grid Technology, Renewable Energy Systems"
+Electronics and Communication Engineering,"Electronic Devices, Digital System Design, Signals and Systems, Network Theory, Probability & Stochastic Processes, Analog Circuits, Microcontrollers, Analog & Digital Communication, Digital Signal Processing, Electromagnetic Waves, Computer Architecture, Control Systems, Embedded Systems, Computer Networks, VLSI Design, Mobile Communication & Networks, IoT, Cyber Security, Machine Learning"
+Energy Engineering,"Energy and its Resources, Climate Change Understanding and Observations, Energy Storage Systems for Renewables, Electronics for Renewables, Solar Energy Technologies and System Design, Solar Energy System Installations and Maintenance"
+Textile Engineering,"Fibre Science I & II, Yarn Manufacturing I & II, Fabric Manufacturing I & II, Textile Chemical Processing I & II, Properties of Fibres, Textile Testing, Structure and Mechanics of Textiles, Technical Textiles, Apparel Manufacturing Technology, AI & Machine Learning in Textiles"
+Fire Engineering,"Engineering Mathematics, Engineering Physics, Fire Dynamics, Fire Prevention and Protection, Fire Detection & Alarm Systems, Fire Fighting Systems, Industrial Safety, Disaster Management, Building Fire Safety, Risk Assessment, Fire Investigation, Occupational Health & Safety, Environmental Safety, Emergency Planning"
+Food Processing,"Food Industrial Technologies, Food Processing Operations, Quality Control Standards, Plant & Sanitation Equipment, Food Chemistry, Food Microbiology, Packaging Technology, Food Safety Management, Food Engineering, Food Product Development"
+Geoinformatics,"Computer Fundamentals, GIS Fundamentals, Remote Sensing, Digital Image Processing, Spatial Database Management, Cartography, GPS & DGPS, Web GIS, Geospatial Data Analysis, Satellite Data Processing, Geo-database Development, GIS Applications"
+Industrial Engineering,"Probability & Statistics, Operations Research, Industrial Engineering Systems, Data Science & AI/ML, Modelling & Simulation, Robotics & Automation, Supply Chain Management, Quality Engineering, Project Management, Industry 4.0, Human Machine Interaction, Engineering Economy, Operations Planning & Control"
+Information Technology,"Data Structures, Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering, Web Technologies, Cloud Computing, Cyber Security, Artificial Intelligence, Machine Learning, Data Analytics"
+Instrumentation Engineering,"Engineering Physics, Electrical Circuits, Electronic Devices, Sensors & Transducers, Process Instrumentation, Control Systems, Industrial Automation, PLC & SCADA, Embedded Systems, Signal Processing, Industrial Electronics"
+Leather Technology,"Leather Chemistry, Tanning Technology, Leather Processing, Footwear Technology, Leather Product Design, Quality Control, Environmental Management in Tanneries, Leather Engineering, Industrial Management"
+Manufacturing Engineering,"Manufacturing Technology, Machine Tools, CAD/CAM, CNC Programming, Production Planning & Control, Robotics, Automation, Quality Engineering, Materials Science, Industrial Engineering, Additive Manufacturing"
+Marine Engineering,"Applied Mechanics, Thermodynamics, Marine Engines, Ship Construction, Fluid Mechanics, Marine Electrical Systems, Naval Architecture, Marine Automation, Ship Maintenance, Marine Safety, Marine Environmental Engineering"
+B.Tech – Naval Architecture and Ship Building Engineering,Naval Architecture; Ship Building; Hydrostatics and Stability; Fluid Mechanics; Ship Design; Ship Construction and Repair; Resistance and Propulsion; Marine Machinery and Systems; Ship Production Technology; Ship Outfitting; Ship Motion and Control; Shipping Practice; Marine Power Plant; Marine Survey and Certification
+Bachelor of Performing Arts (Theatre Arts/Drama),History of Theatre; Theatre Criticism; Play Writing; Costume Design; Property Making; Theatre Technology; Set Design; Theatre Music
+Agriculture and Allied Sciences,Agriculture; Horticulture; Forestry; Biotechnology
+Defence Forces,Mathematics; Physics; General Ability
+Design and Fine Arts,Drawing; Design; Fine Arts; Fashion
+Economics,Microeconomics; Macroeconomics; Statistics
+"Hotel, Hospitality and Tourism Management",Hotel Management; Food Production; Tourism
+Law,Constitutional Law; Criminal Law; Civil Law
+Mass Communication,Journalism; Advertising; Public Relations
+Medicine and Surgery,Anatomy; Physiology; Pharmacology
+Paramedical and Allied Health Sciences,Medical Laboratory; Radiology; Operation Theatre
+Performing Arts,Drama; Music; Dance; Theatre
+Sports and Physical Education,Sports Science; Physical Education
+Veterinary and Fishery Sciences,Veterinary Science; Fisheries; Animal Husbandry
